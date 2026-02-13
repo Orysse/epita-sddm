@@ -1,0 +1,17 @@
+[SddmGreeterTheme]
+Name=Modernized EPITA Theme
+Description=Modernized Qt6 SDDM theme with authentication feedback
+Author=Your Name
+Copyright=(c) 2024
+License=GPLv3+
+Type=sddm-theme
+Version=2.0
+Website=https://github.com/yourname/your-theme
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6
+TranslationsDirectory=translations
+Theme-Id=epita-modern
+Theme-API=2.0
+
